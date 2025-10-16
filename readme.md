@@ -2,6 +2,10 @@
 
 "Explorando o Brasil" é um site que oferece informações sobre destinos turísticos famosos do Brasil, permitindo que os usuários descubram locais incríveis e entrem em contato com a equipe da agência fictícia. O site possui informações sobre locais como Rio de Janeiro, Foz do Iguaçu, Fernando de Noronha e Lençóis Maranhenses.
 
+### Preview
+
+![Preview](./doc/preview.png)
+
 ## Descrição
 
 Este projeto foi desenvolvido para a atividade bimestral final da matéria de desenvolvimento de aplições WEB do curso de Sistemas da informação de 2024, possuí elementos como:
